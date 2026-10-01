@@ -9,7 +9,7 @@ void ejecutar_programa(int numero) {
 
     sprintf(argumento, "%d", numero);
 
-    printf("Hijo PID=%d: ejecutando fibo...\n", getpid());
+    printf("Hijo %d PID=%d: ejecutando fibo...\n", numero, getpid());
 
     execl("./fibo", argumento, NULL);
 
